@@ -3,3 +3,8 @@
 	url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/sourcedata/raw
 	datalad-id = 76b736aa-2714-420b-8d56-2cfb4e51da3e
 	datalad-url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/sourcedata/raw
+[submodule "sourcedata/NIDM"]
+	path = sourcedata/NIDM
+	url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/derivatives/nidm_4.5.0
+	datalad-id = cd6b5dfb-5236-4483-ae2b-8f5beae69724
+	datalad-url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/derivatives/nidm_4.5.0
