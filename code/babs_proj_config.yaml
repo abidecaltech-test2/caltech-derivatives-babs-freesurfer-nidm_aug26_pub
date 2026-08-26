@@ -1,0 +1,27 @@
+processing_level: 'subject'
+queue: 'slurm'
+
+# input dataset's name(s)
+input_datasets:
+
+  BIDS:
+    origin_url: '/orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/sourcedata/raw'
+    path_in_babs: 'sourcedata/BIDS'
+    unzipped_path_containing_subject_dirs: 'sourcedata/BIDS'
+    is_zipped: false
+
+  NIDM:
+    origin_url: '/orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/derivatives/nidm_4.5.0'
+    path_in_babs: 'sourcedata/NIDM'
+    unzipped_path_containing_subject_dirs: 'sourcedata/NIDM'
+    is_zipped: false
+
+
+# container ds:
+container:
+  name: 'freesurfer-nidm-bidsapp-0-1-0'
+  path_in: '/orcd/scratch/bcs/001/yibei/simple2/fs_bidsapp_babs/study-ABIDE_aug26/freesurfer-nidm_bidsapp-container'
+
+container_images:
+
+  - 'containers/.datalad/environments/freesurfer-nidm-bidsapp-0-1-0/image'
