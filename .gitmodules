@@ -8,3 +8,8 @@
 	url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/derivatives/nidm_4.5.0
 	datalad-id = cd6b5dfb-5236-4483-ae2b-8f5beae69724
 	datalad-url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/derivatives/nidm_4.5.0
+[submodule "containers"]
+	path = containers
+	url = /orcd/scratch/bcs/001/yibei/simple2/fs_bidsapp_babs/study-ABIDE_aug26/freesurfer-nidm_bidsapp-container
+	datalad-id = f6bd6ec1-ed51-4989-ad7a-628a7f15dcbf
+	datalad-url = /orcd/scratch/bcs/001/yibei/simple2/fs_bidsapp_babs/study-ABIDE_aug26/freesurfer-nidm_bidsapp-container
