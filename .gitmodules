@@ -1,0 +1,5 @@
+[submodule "sourcedata/BIDS"]
+	path = sourcedata/BIDS
+	url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/sourcedata/raw
+	datalad-id = 76b736aa-2714-420b-8d56-2cfb4e51da3e
+	datalad-url = /orcd/data/satra/002/datasets/simple2_datalad/study-ABIDE/site-Caltech/sourcedata/raw
