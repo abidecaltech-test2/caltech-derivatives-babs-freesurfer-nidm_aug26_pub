@@ -1,0 +1,12 @@
+
+input_ria
+output_ria
+logs
+.*_datalad_lock
+code/babs_proj_config.yaml.lock
+code/job_status.csv
+code/job_status.csv.lock
+code/job_submit.csv
+code/job_submit.csv.lock
+code/check_setup/test_job_info.yaml
+code/check_setup/check_env.yaml
