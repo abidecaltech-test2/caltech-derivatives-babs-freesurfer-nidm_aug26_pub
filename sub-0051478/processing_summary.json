@@ -1,1 +1,28 @@
-../.git/annex/objects/7W/0G/MD5E-s573--4e60dbb1dfcd78ecdfd4515543f67b6f.json/MD5E-s573--4e60dbb1dfcd78ecdfd4515543f67b6f.json
+{
+  "total": 1,
+  "success": 1,
+  "failure": 0,
+  "skipped": 0,
+  "success_list": [
+    "sub-0051478"
+  ],
+  "failure_list": [],
+  "skipped_list": [],
+  "version_info": {
+    "freesurfer-nidm": {
+      "version": "0.1.0",
+      "source": "setup.py",
+      "timestamp": "2026-08-27T07:20:40.087440"
+    },
+    "freesurfer": {
+      "version": "8.0.0",
+      "source": "base_image",
+      "build_stamp": null,
+      "image": "vnmd/freesurfer_8.0.0"
+    },
+    "python": {
+      "version": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+      "packages": {}
+    }
+  }
+}

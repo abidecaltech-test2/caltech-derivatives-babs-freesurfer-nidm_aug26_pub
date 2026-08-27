@@ -1,1 +1,16 @@
-../../../.git/annex/objects/QF/2q/MD5E-s1721--470bb651246d00a92d2f8ca98e77aa9e/MD5E-s1721--470bb651246d00a92d2f8ca98e77aa9e
+# Measure BrainSeg, BrainSegVol, Brain Segmentation Volume, 1474210.000000000000, mm^3
+# Measure BrainSegNotVent, BrainSegVolNotVent, Brain Segmentation Volume Without Ventricles, 1164255.000000000000, mm^3
+# Measure SupraTentorial, SupraTentorialVol, Supratentorial volume, 1345927.000000000000, mm^3
+# Measure SupraTentorialNotVent, SupraTentorialVolNotVent, Supratentorial volume, 1035972.000000000000, mm^3
+# Measure SubCortGray, SubCortGrayVol, Subcortical gray matter volume, 64584.000000000000, mm^3
+# Measure lhCortex, lhCortexVol, Left hemisphere cortical gray matter volume, 250051.999999902677, mm^3
+# Measure rhCortex, rhCortexVol, Right hemisphere cortical gray matter volume, 251526.838515025156, mm^3
+# Measure Cortex, CortexVol, Total cortical gray matter volume, 501578.838514927833, mm^3
+# Measure TotalGray, TotalGrayVol, Total gray matter volume, 665481.838514927775, mm^3
+# Measure lhCerebralWhiteMatter, lhCerebralWhiteMatterVol, Left hemisphere cerebral white matter volume, 247350.500000000000, mm^3
+# Measure rhCerebralWhiteMatter, rhCerebralWhiteMatterVol, Right hemisphere cerebral white matter volume, 245317.500000000000, mm^3
+# Measure CerebralWhiteMatter, CerebralWhiteMatterVol, Total cerebral white matter volume, 492668.000000000000, mm^3
+# Measure Mask, MaskVol, Mask Volume, 1523927.000000000000, mm^3
+# Measure SupraTentorialNotVentVox, SupraTentorialVolNotVentVox, Supratentorial volume voxel count, 1035972.000000000000, mm^3
+# Measure BrainSegNotVentSurf, BrainSegVolNotVentSurf, Brain Segmentation Volume Without Ventricles from Surf, 1164255.000000000000, mm^3
+# Measure VentricleChoroidVol, VentricleChoroidVol, Volume of ventricles and choroid plexus, 11890.000000000000, mm^3

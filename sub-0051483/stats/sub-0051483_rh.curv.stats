@@ -1,1 +1,220 @@
-../../.git/annex/objects/20/f6/MD5E-s16413--b99c1a8a9294f5a83b6dafb20db92e53/MD5E-s16413--b99c1a8a9294f5a83b6dafb20db92e53
+
+Raw <mean> +- <std> (using 'rh.curv'):                -0.03123 +- 0.1706 
+       Raw Min:                                       -0.80667 at vertex 121013  
+       Raw Max:                                        0.58019 at vertex 76697   
+       Raw Curvature Calculation Type:                discrete
+       Raw Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+       Raw Total Surface Area:                     88634.61719 mm^2
+       Raw Total Number of Vertices:                    145802
+       Raw Average Vertex Area (Whole Surface):        0.60791 mm^2
+       Raw Natural Surface Integral:               -2064.74634
+       Raw Rectified Surface Integral:             11611.51270
+       Raw Positive Surface Integral:               4773.38281
+       Raw Negative Surface Integral:               6838.12939
+       Raw Mean Natural Surface Integral:             -0.01416 across 145802 (100.00%) vertices
+       Raw Mean Rectified Surface Integral:            0.07964 across 145802 (100.00%) vertices
+       Raw Mean Positive Surface Integral:             0.06773 across 70478 (48.34%) vertices
+       Raw Mean Negative Surface Integral:             0.09078 across 75324 (51.66%) vertices
+       Raw AreaNorm Natural Surface Integral:         -0.02329 across 88635.382812 (100.00%) mm^2
+       Raw AreaNorm Rectified Surface Integral:        0.13100 across 88635.382812 (100.00%) mm^2
+       Raw AreaNorm Positive Surface Integral:         0.10934 across 43656.437500 (49.25%) mm^2
+       Raw AreaNorm Negative Surface Integral:         0.15203 across 44978.105469 (50.75%) mm^2
+
+Raw <mean> +- <std> (using 'rh.sulc'):                -0.00000 +- 5.5232 
+       Raw Min:                                      -13.57231 at vertex 87597   
+       Raw Max:                                       16.68398 at vertex 140452  
+       Raw Curvature Calculation Type:                discrete
+       Raw Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+       Raw Total Surface Area:                     88634.61719 mm^2
+       Raw Total Number of Vertices:                    145802
+       Raw Average Vertex Area (Whole Surface):        0.60791 mm^2
+       Raw Natural Surface Integral:                8851.97168
+       Raw Rectified Surface Integral:            395645.28125
+       Raw Positive Surface Integral:             202248.62500
+       Raw Negative Surface Integral:             193396.65625
+       Raw Mean Natural Surface Integral:              0.06071 across 145802 (100.00%) vertices
+       Raw Mean Rectified Surface Integral:            2.71358 across 145802 (100.00%) vertices
+       Raw Mean Positive Surface Integral:             2.95361 across 68475 (46.96%) vertices
+       Raw Mean Negative Surface Integral:             2.50102 across 77327 (53.04%) vertices
+       Raw AreaNorm Natural Surface Integral:          0.09987 across 88635.382812 (100.00%) mm^2
+       Raw AreaNorm Rectified Surface Integral:        4.46374 across 88635.382812 (100.00%) mm^2
+       Raw AreaNorm Positive Surface Integral:         4.81243 across 42026.339844 (47.42%) mm^2
+       Raw AreaNorm Negative Surface Integral:         4.14943 across 46608.054688 (52.58%) mm^2
+
+K <mean> +- <std> (using 'rh.smoothwm'):               0.07947 +- 23.0287 mm^-2
+         K Min:                                      -48.01153 at vertex 120004  
+         K Max:                                     8792.11230 at vertex 248     
+         K Curvature Calculation Type:                discrete
+         K Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+         K Total Surface Area:                     88634.61719 mm^2
+         K Total Number of Vertices:                    145802
+         K Average Vertex Area (Whole Surface):        0.60791 mm^2
+         K Natural Surface Integral:                   9.75667
+         K Rectified Surface Integral:              3686.76758
+         K Positive Surface Integral:               1848.26208
+         K Negative Surface Integral:               1838.50549
+         K Mean Natural Surface Integral:              0.00007 across 145802 (100.00%) vertices
+         K Mean Rectified Surface Integral:            0.02529 across 145802 (100.00%) vertices
+         K Mean Positive Surface Integral:             0.02709 across 68226 (46.79%) vertices
+         K Mean Negative Surface Integral:             0.02370 across 77576 (53.21%) vertices
+         K AreaNorm Natural Surface Integral:          0.00011 across 88635.382812 (100.00%) mm^2
+         K AreaNorm Rectified Surface Integral:        0.04159 across 88635.382812 (100.00%) mm^2
+         K AreaNorm Positive Surface Integral:         0.04929 across 37495.738281 (42.30%) mm^2
+         K AreaNorm Negative Surface Integral:         0.03595 across 51138.964844 (57.70%) mm^2
+
+H <mean> +- <std> (using 'rh.smoothwm'):              -0.04656 +- 0.7446 mm^-1
+         H Min:                                      -31.60423 at vertex 120004  
+         H Max:                                      246.99242 at vertex 248     
+         H Curvature Calculation Type:                discrete
+         H Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+         H Total Surface Area:                     88634.61719 mm^2
+         H Total Number of Vertices:                    145802
+         H Average Vertex Area (Whole Surface):        0.60791 mm^2
+         H Natural Surface Integral:               -1328.71741
+         H Rectified Surface Integral:             15414.18945
+         H Positive Surface Integral:               7042.73633
+         H Negative Surface Integral:               8371.45312
+         H Mean Natural Surface Integral:             -0.00911 across 145802 (100.00%) vertices
+         H Mean Rectified Surface Integral:            0.10572 across 145802 (100.00%) vertices
+         H Mean Positive Surface Integral:             0.08926 across 78905 (54.12%) vertices
+         H Mean Negative Surface Integral:             0.12514 across 66897 (45.88%) vertices
+         H AreaNorm Natural Surface Integral:         -0.01499 across 88635.382812 (100.00%) mm^2
+         H AreaNorm Rectified Surface Integral:        0.17391 across 88635.382812 (100.00%) mm^2
+         H AreaNorm Positive Surface Integral:         0.13968 across 50422.285156 (56.89%) mm^2
+         H AreaNorm Negative Surface Integral:         0.21908 across 38212.242188 (43.11%) mm^2
+
+k1 <mean> +- <std> (using 'rh.smoothwm'):             -0.10083 +- 1.4276 mm^-1
+        k1 Min:                                      -63.95911 at vertex 120004  
+        k1 Max:                                      475.49438 at vertex 248     
+        k1 Curvature Calculation Type:                discrete
+        k1 Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+        k1 Total Surface Area:                     88634.61719 mm^2
+        k1 Total Number of Vertices:                    145802
+        k1 Average Vertex Area (Whole Surface):        0.60791 mm^2
+        k1 Natural Surface Integral:               -3605.02197
+        k1 Rectified Surface Integral:             32249.02148
+        k1 Positive Surface Integral:              14322.00000
+        k1 Negative Surface Integral:              17927.02148
+        k1 Mean Natural Surface Integral:             -0.02473 across 145802 (100.00%) vertices
+        k1 Mean Rectified Surface Integral:            0.22118 across 145802 (100.00%) vertices
+        k1 Mean Positive Surface Integral:             0.18151 across 78905 (54.12%) vertices
+        k1 Mean Negative Surface Integral:             0.26798 across 66897 (45.88%) vertices
+        k1 AreaNorm Natural Surface Integral:         -0.04067 across 88635.382812 (100.00%) mm^2
+        k1 AreaNorm Rectified Surface Integral:        0.36384 across 88635.382812 (100.00%) mm^2
+        k1 AreaNorm Positive Surface Integral:         0.28404 across 50422.285156 (56.89%) mm^2
+        k1 AreaNorm Negative Surface Integral:         0.46914 across 38212.242188 (43.11%) mm^2
+
+k2 <mean> +- <std> (using 'rh.smoothwm'):              0.00770 +- 0.1375 mm^-1
+        k2 Min:                                       -3.39886 at vertex 731     
+        k2 Max:                                       18.49046 at vertex 248     
+        k2 Curvature Calculation Type:                discrete
+        k2 Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+        k2 Total Surface Area:                     88634.61719 mm^2
+        k2 Total Number of Vertices:                    145802
+        k2 Average Vertex Area (Whole Surface):        0.60791 mm^2
+        k2 Natural Surface Integral:                 947.58716
+        k2 Rectified Surface Integral:              7140.49854
+        k2 Positive Surface Integral:               4044.04297
+        k2 Negative Surface Integral:               3096.45581
+        k2 Mean Natural Surface Integral:              0.00650 across 145802 (100.00%) vertices
+        k2 Mean Rectified Surface Integral:            0.04897 across 145802 (100.00%) vertices
+        k2 Mean Positive Surface Integral:             0.05063 across 79867 (54.78%) vertices
+        k2 Mean Negative Surface Integral:             0.04696 across 65935 (45.22%) vertices
+        k2 AreaNorm Natural Surface Integral:          0.01069 across 88635.382812 (100.00%) mm^2
+        k2 AreaNorm Rectified Surface Integral:        0.08056 across 88635.382812 (100.00%) mm^2
+        k2 AreaNorm Positive Surface Integral:         0.08320 across 48608.046875 (54.84%) mm^2
+        k2 AreaNorm Negative Surface Integral:         0.07736 across 40026.402344 (45.16%) mm^2
+
+S <mean> +- <std> (using 'rh.smoothwm'):               1.90834 +- 547.0873 mm^-2
+         S Min:                                        0.00000 at vertex 631     
+         S Max:                                   208852.57812 at vertex 248     
+         S Curvature Calculation Type:                discrete
+         S Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+         S Total Surface Area:                     88634.61719 mm^2
+         S Total Number of Vertices:                    145802
+         S Average Vertex Area (Whole Surface):        0.60791 mm^2
+         S Natural Surface Integral:               25637.35547
+         S Rectified Surface Integral:             25637.35547
+         S Positive Surface Integral:              25637.35547
+         S Negative Surface Integral:                  0.00000
+         S Mean Natural Surface Integral:              0.17584 across 145802 (100.00%) vertices
+         S Mean Rectified Surface Integral:            0.17584 across 145802 (100.00%) vertices
+         S Mean Positive Surface Integral:             0.17584 across 145802 (100.00%) vertices
+         S Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+         S AreaNorm Natural Surface Integral:          0.28925 across 88635.382812 (100.00%) mm^2
+         S AreaNorm Rectified Surface Integral:        0.28925 across 88635.382812 (100.00%) mm^2
+         S AreaNorm Positive Surface Integral:         0.28925 across 88635.382812 (100.00%) mm^2
+         S AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+C <mean> +- <std> (using 'rh.smoothwm'):               0.32452 +- 0.9635 mm^-2
+         C Min:                                        0.00666 at vertex 144566  
+         C Max:                                      336.47943 at vertex 248     
+         C Curvature Calculation Type:                discrete
+         C Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+         C Total Surface Area:                     88634.61719 mm^2
+         C Total Number of Vertices:                    145802
+         C Average Vertex Area (Whole Surface):        0.60791 mm^2
+         C Natural Surface Integral:               23762.71680
+         C Rectified Surface Integral:             23762.71680
+         C Positive Surface Integral:              23762.71680
+         C Negative Surface Integral:                  0.00000
+         C Mean Natural Surface Integral:              0.16298 across 145802 (100.00%) vertices
+         C Mean Rectified Surface Integral:            0.16298 across 145802 (100.00%) vertices
+         C Mean Positive Surface Integral:             0.16298 across 145802 (100.00%) vertices
+         C Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+         C AreaNorm Natural Surface Integral:          0.26810 across 88635.382812 (100.00%) mm^2
+         C AreaNorm Rectified Surface Integral:        0.26810 across 88635.382812 (100.00%) mm^2
+         C AreaNorm Positive Surface Integral:         0.26810 across 88635.382812 (100.00%) mm^2
+         C AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+BE <mean> +- <std> (using 'rh.smoothwm'):              2.06727 +- 593.1258 mm^-2
+        BE Min:                                        0.00009 at vertex 144566  
+        BE Max:                                   226436.79688 at vertex 248     
+        BE Curvature Calculation Type:                discrete
+        BE Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+        BE Total Surface Area:                     88634.61719 mm^2
+        BE Total Number of Vertices:                    145802
+        BE Average Vertex Area (Whole Surface):        0.60791 mm^2
+        BE Natural Surface Integral:               25656.53125
+        BE Rectified Surface Integral:             25656.53125
+        BE Positive Surface Integral:              25656.53125
+        BE Negative Surface Integral:                  0.00000
+        BE Mean Natural Surface Integral:              0.17597 across 145802 (100.00%) vertices
+        BE Mean Rectified Surface Integral:            0.17597 across 145802 (100.00%) vertices
+        BE Mean Positive Surface Integral:             0.17597 across 145802 (100.00%) vertices
+        BE Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+        BE AreaNorm Natural Surface Integral:          0.28946 across 88635.382812 (100.00%) mm^2
+        BE AreaNorm Rectified Surface Integral:        0.28946 across 88635.382812 (100.00%) mm^2
+        BE AreaNorm Positive Surface Integral:         0.28946 across 88635.382812 (100.00%) mm^2
+        BE AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+FI <mean> +- <std> (using 'rh.smoothwm'):              1.92426 +- 569.2058 mm^-2
+        FI Min:                                        0.00000 at vertex 631     
+        FI Max:                                   217302.79688 at vertex 248     
+        FI Curvature Calculation Type:                discrete
+        FI Mean Vertex Separation (Whole Surface):     0.84293 +- 0.14478 mm
+        FI Total Surface Area:                     88634.61719 mm^2
+        FI Total Number of Vertices:                    145802
+        FI Average Vertex Area (Whole Surface):        0.60791 mm^2
+        FI Natural Surface Integral:               20849.43359
+        FI Rectified Surface Integral:             20849.43359
+        FI Positive Surface Integral:              20849.43359
+        FI Negative Surface Integral:                  0.00000
+        FI Mean Natural Surface Integral:              0.14300 across 145802 (100.00%) vertices
+        FI Mean Rectified Surface Integral:            0.14300 across 145802 (100.00%) vertices
+        FI Mean Positive Surface Integral:             0.14300 across 145802 (100.00%) vertices
+        FI Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+        FI AreaNorm Natural Surface Integral:          0.23523 across 88635.382812 (100.00%) mm^2
+        FI AreaNorm Rectified Surface Integral:        0.23523 across 88635.382812 (100.00%) mm^2
+        FI AreaNorm Positive Surface Integral:         0.23523 across 88635.382812 (100.00%) mm^2
+        FI AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+curv -- calculation type:                                discrete
+curv -- Folding Index (FI):                            1659.14526
+curv -- Intrinsic Curvature Index - positive (ICIp):    147.08002
+curv -- Intrinsic Curvature Index - negative (ICIn):    146.30362
+curv -- Intrinsic Curvature Index - natural  (ICIt):      0.77641
+
+Mean across 10 curvatures: 6.1329e-01 +- 8.9341e-01
+
+

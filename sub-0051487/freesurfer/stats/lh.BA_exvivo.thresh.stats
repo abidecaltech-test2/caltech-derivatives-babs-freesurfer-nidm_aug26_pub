@@ -1,1 +1,74 @@
-../../../.git/annex/objects/q2/pk/MD5E-s4390--8f91bed902be6873b920b647a55cee8f/MD5E-s4390--8f91bed902be6873b920b647a55cee8f
+# Table of FreeSurfer cortical parcellation anatomical statistics 
+# 
+# CreationTime 2026/08/27-10:42:46-GMT
+# generating_program mris_anatomical_stats
+# cvs_version 8.0.0
+# mrisurf.c-cvs_version 8.0.0
+# cmdline mris_anatomical_stats -th3 -mgz -f ../stats/lh.BA_exvivo.thresh.stats -b -a ./lh.BA_exvivo.thresh.annot -c ./BA_exvivo.thresh.ctab sub-0051487 lh white 
+# sysname  Linux
+# hostname node1613
+# machine  x86_64
+# user     yibei
+# 
+# SUBJECTS_DIR /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-30-sub-0051487/ds/outputs/.fs_staging
+# anatomy_type surface
+# subjectname sub-0051487
+# hemi lh
+# AnnotationFile ./lh.BA_exvivo.thresh.annot
+# AnnotationFileTimeStamp 2026/08/27 10:42:42
+# Measure Cortex, NumVert, Number of Vertices, 134449, unitless
+# Measure Cortex, WhiteSurfArea, White Surface Total Area, 91565.8, mm^2
+# BrainVolStatsFixed-NotNeeded because voxelvolume=1mm3
+# Measure BrainSeg, BrainSegVol, Brain Segmentation Volume, 1446532.000000, mm^3
+# Measure BrainSegNotVent, BrainSegVolNotVent, Brain Segmentation Volume Without Ventricles, 1140063.000000, mm^3
+# Measure BrainSegNotVentSurf, BrainSegVolNotVentSurf, Brain Segmentation Volume Without Ventricles from Surf, 1140063.000000, mm^3
+# Measure Cortex, CortexVol, Total cortical gray matter volume, 548534.988409, mm^3
+# Measure SupraTentorial, SupraTentorialVol, Supratentorial volume, 1302912.000000, mm^3
+# Measure SupraTentorialNotVent, SupraTentorialVolNotVent, Supratentorial volume, 996443.000000, mm^3
+# Measure EstimatedTotalIntraCranialVol, eTIV, Estimated Total Intracranial Volume, 1522650.578055, mm^3
+# NTableCols 10
+# TableCol  1 ColHeader StructName
+# TableCol  1 FieldName Structure Name
+# TableCol  1 Units     NA
+# TableCol  2 ColHeader NumVert
+# TableCol  2 FieldName Number of Vertices
+# TableCol  2 Units     unitless
+# TableCol  3 ColHeader SurfArea
+# TableCol  3 FieldName Surface Area
+# TableCol  3 Units     mm^2
+# TableCol  4 ColHeader GrayVol
+# TableCol  4 FieldName Gray Matter Volume
+# TableCol  4 Units     mm^3
+# TableCol  5 ColHeader ThickAvg 
+# TableCol  5 FieldName Average Thickness
+# TableCol  5 Units     mm
+# TableCol  6 ColHeader ThickStd
+# TableCol  6 FieldName Thickness StdDev
+# TableCol  6 Units     mm 
+# TableCol  7 ColHeader MeanCurv
+# TableCol  7 FieldName Integrated Rectified Mean Curvature
+# TableCol  7 Units     mm^-1
+# TableCol  8 ColHeader GausCurv 
+# TableCol  8 FieldName Integrated Rectified Gaussian Curvature
+# TableCol  8 Units     mm^-2
+# TableCol  9 ColHeader  FoldInd
+# TableCol  9 FieldName  Folding Index 
+# TableCol  9 Units      unitless 
+# TableCol 10 ColHeader CurvInd
+# TableCol 10 FieldName Intrinsic Curvature Index
+# TableCol 10 Units     unitless
+# ColHeaders StructName NumVert SurfArea GrayVol ThickAvg ThickStd MeanCurv GausCurv FoldInd CurvInd
+BA1_exvivo.thresh                           779    449   1402  2.298 0.658     0.125     0.046       10     1.1
+BA2_exvivo.thresh                          1659   1097   2796  2.460 0.596     0.116     0.026       16     1.7
+BA3a_exvivo.thresh                         1050    717    937  1.808 0.361     0.126     0.029        7     1.3
+BA3b_exvivo.thresh                         1572   1069   1951  1.741 0.504     0.098     0.020       11     1.3
+BA4a_exvivo.thresh                         1863   1108   3607  2.883 0.526     0.099     0.034       42     2.3
+BA4p_exvivo.thresh                         1245    843   1850  2.441 0.533     0.111     0.025        8     1.5
+BA6_exvivo.thresh                          6179   4128  14643  3.068 0.665     0.119     0.032       61     7.5
+BA44_exvivo.thresh                         1374    969   3219  2.962 0.429     0.103     0.021       14     1.2
+BA45_exvivo.thresh                         1159    773   3472  3.265 0.500     0.131     0.029       17     1.3
+V1_exvivo.thresh                           3298   2445   3552  1.522 0.415     0.156     0.044       49     6.6
+V2_exvivo.thresh                           4114   2816   4748  1.725 0.499     0.157     0.045       64     7.8
+MT_exvivo.thresh                            572    389    992  2.253 0.541     0.120     0.021        6     0.5
+perirhinal_exvivo.thresh                    309    228    978  4.008 0.629     0.115     0.030        2     0.4
+entorhinal_exvivo.thresh                    413    268   1114  3.567 0.607     0.093     0.022        2     0.4

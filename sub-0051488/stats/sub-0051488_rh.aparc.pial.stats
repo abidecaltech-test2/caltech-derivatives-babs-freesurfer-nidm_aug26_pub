@@ -1,1 +1,95 @@
-../../.git/annex/objects/09/J4/MD5E-s6709--7c13cb66051044c4ced54b78282caa55/MD5E-s6709--7c13cb66051044c4ced54b78282caa55
+# Table of FreeSurfer cortical parcellation anatomical statistics 
+# 
+# CreationTime 2026/08/27-10:41:12-GMT
+# generating_program mris_anatomical_stats
+# cvs_version 8.0.0
+# mrisurf.c-cvs_version 8.0.0
+# cmdline mris_anatomical_stats -th3 -mgz -cortex ../label/rh.cortex.label -f ../stats/rh.aparc.pial.stats -b -a ../label/rh.aparc.annot -c ../label/aparc.annot.ctab sub-0051488 rh pial 
+# sysname  Linux
+# hostname node1609
+# machine  x86_64
+# user     yibei
+# 
+# SUBJECTS_DIR /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-31-sub-0051488/ds/outputs/.fs_staging
+# anatomy_type surface
+# subjectname sub-0051488
+# hemi rh
+# AnnotationFile ../label/rh.aparc.annot
+# AnnotationFileTimeStamp 2026/08/27 10:18:50
+# Measure Cortex, NumVert, Number of Vertices, 114034, unitless
+# Measure Cortex, PialSurfArea, Pial Surface Total Area, 96735.9, mm^2
+# Measure Cortex, MeanThickness, Mean Thickness, 2.70218, mm
+# BrainVolStatsFixed-NotNeeded because voxelvolume=1mm3
+# Measure BrainSeg, BrainSegVol, Brain Segmentation Volume, 1346567.000000, mm^3
+# Measure BrainSegNotVent, BrainSegVolNotVent, Brain Segmentation Volume Without Ventricles, 1063749.000000, mm^3
+# Measure BrainSegNotVentSurf, BrainSegVolNotVentSurf, Brain Segmentation Volume Without Ventricles from Surf, 1063749.000000, mm^3
+# Measure Cortex, CortexVol, Total cortical gray matter volume, 477662.156967, mm^3
+# Measure SupraTentorial, SupraTentorialVol, Supratentorial volume, 1208103.000000, mm^3
+# Measure SupraTentorialNotVent, SupraTentorialVolNotVent, Supratentorial volume, 925285.000000, mm^3
+# Measure EstimatedTotalIntraCranialVol, eTIV, Estimated Total Intracranial Volume, 1445030.880318, mm^3
+# NTableCols 10
+# TableCol  1 ColHeader StructName
+# TableCol  1 FieldName Structure Name
+# TableCol  1 Units     NA
+# TableCol  2 ColHeader NumVert
+# TableCol  2 FieldName Number of Vertices
+# TableCol  2 Units     unitless
+# TableCol  3 ColHeader SurfArea
+# TableCol  3 FieldName Surface Area
+# TableCol  3 Units     mm^2
+# TableCol  4 ColHeader GrayVol
+# TableCol  4 FieldName Gray Matter Volume
+# TableCol  4 Units     mm^3
+# TableCol  5 ColHeader ThickAvg 
+# TableCol  5 FieldName Average Thickness
+# TableCol  5 Units     mm
+# TableCol  6 ColHeader ThickStd
+# TableCol  6 FieldName Thickness StdDev
+# TableCol  6 Units     mm 
+# TableCol  7 ColHeader MeanCurv
+# TableCol  7 FieldName Integrated Rectified Mean Curvature
+# TableCol  7 Units     mm^-1
+# TableCol  8 ColHeader GausCurv 
+# TableCol  8 FieldName Integrated Rectified Gaussian Curvature
+# TableCol  8 Units     mm^-2
+# TableCol  9 ColHeader  FoldInd
+# TableCol  9 FieldName  Folding Index 
+# TableCol  9 Units      unitless 
+# TableCol 10 ColHeader CurvInd
+# TableCol 10 FieldName Intrinsic Curvature Index
+# TableCol 10 Units     unitless
+# ColHeaders StructName NumVert SurfArea GrayVol ThickAvg ThickStd MeanCurv GausCurv FoldInd CurvInd
+bankssts                                   1099    634   1985  2.942 0.428     0.115     0.030       14     1.5
+caudalanteriorcingulate                     805    683   1598  2.592 0.609     0.163     0.060       33     1.3
+caudalmiddlefrontal                        2432   1836   4908  2.790 0.484     0.118     0.025       53     2.4
+cuneus                                     1954   1703   2861  1.956 0.518     0.147     0.035       42     2.9
+entorhinal                                  702    805   1899  3.177 0.679     0.199     0.058       15     1.7
+fusiform                                   3876   3500   9209  2.849 0.633     0.153     0.039      102     6.1
+inferiorparietal                           6878   5651  14314  2.713 0.498     0.139     0.034      219     9.8
+inferiortemporal                           4281   4357  10815  2.842 0.656     0.172     0.038       95     7.2
+isthmuscingulate                           1181   1055   2355  2.503 0.800     0.182     0.053       33     2.6
+lateraloccipital                           5683   4809   9941  2.272 0.600     0.142     0.034      209     8.1
+lateralorbitofrontal                       3062   2512   6798  2.938 0.658     0.160     0.048      123     6.0
+lingual                                    3711   3215   6084  2.098 0.651     0.156     0.046      178     6.0
+medialorbitofrontal                        2792   2549   6017  2.694 0.686     0.169     0.046       86     5.1
+middletemporal                             4536   4567  12068  2.991 0.629     0.159     0.035       83     7.1
+parahippocampal                             895    808   1949  2.725 0.834     0.171     0.046       13     2.2
+paracentral                                2339   1572   4015  2.611 0.532     0.111     0.031       71     2.4
+parsopercularis                            1522   1297   3445  2.905 0.470     0.134     0.030       22     1.9
+parsorbitalis                              1212   1255   3226  2.993 0.506     0.180     0.035      161     1.7
+parstriangularis                           2134   2107   5135  2.752 0.525     0.164     0.035       62     3.4
+pericalcarine                              1827   1264   1991  1.548 0.390     0.129     0.037       51     2.4
+postcentral                                6039   4520   9090  2.174 0.661     0.112     0.025       64     5.9
+posteriorcingulate                         1491   1131   2645  2.525 0.638     0.149     0.046       99     2.4
+precentral                                 7240   5391  14010  2.725 0.722     0.110     0.024      119     7.1
+precuneus                                  5483   4025  10510  2.680 0.460     0.127     0.033      105     7.0
+rostralanteriorcingulate                    685    740   1967  3.133 0.667     0.174     0.041        8     1.2
+rostralmiddlefrontal                       7460   6852  16933  2.731 0.546     0.161     0.039      425    11.0
+superiorfrontal                            9109   7880  22771  3.204 0.517     0.137     0.034      185    12.0
+superiorparietal                           7637   6155  13832  2.437 0.470     0.124     0.027      105     8.2
+superiortemporal                           5029   4410  12598  3.150 0.745     0.138     0.034       66     6.8
+supramarginal                              5671   4941  12378  2.739 0.515     0.144     0.032       98     7.3
+frontalpole                                 456    689   1513  2.914 0.850     0.253     0.045        6     1.0
+temporalpole                                841   1126   3143  3.661 0.622     0.226     0.050       21     1.8
+transversetemporal                          432    397    882  2.591 0.357     0.123     0.033        2     0.6
+insula                                     3540   2302   6992  2.979 0.916     0.150     0.060      180     8.0

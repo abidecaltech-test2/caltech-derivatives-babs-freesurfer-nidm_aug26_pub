@@ -1,1 +1,92 @@
-../../../.git/annex/objects/KP/X4/MD5E-s6803--67ecde74bfb497b72457f1ceafc1e794/MD5E-s6803--67ecde74bfb497b72457f1ceafc1e794
+# Title Segmentation Statistics 
+# 
+# generating_program mri_segstats
+# cvs_version 8.0.0
+# cmdline mri_segstats --in /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-10-sub-0051467/ds/outputs/.fs_staging/sub-0051467/surf/rh.w-g.pct.mgh --annot sub-0051467 rh aparc --sum /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-10-sub-0051467/ds/outputs/.fs_staging/sub-0051467/stats/rh.w-g.pct.stats --snr 
+# sysname  Linux
+# hostname node1604
+# machine  x86_64
+# user     yibei
+# anatomy_type surface
+# 
+# SUBJECTS_DIR /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-10-sub-0051467/ds/outputs/.fs_staging
+# subjectname sub-0051467
+# Annot sub-0051467 rh aparc
+# ColorTable /tmp/tmp.TlMgog.ctab 
+# ColorTableTimeStamp 2026/08/27 04:56:44 
+# InVolFile  /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-10-sub-0051467/ds/outputs/.fs_staging/sub-0051467/surf/rh.w-g.pct.mgh 
+# InVolFileTimeStamp  2026/08/27 04:56:43 
+# InVolFrame 0 
+# Only reporting non-empty segmentations
+# VertexArea_mm2 0.689794 
+# TableCol  1 ColHeader Index 
+# TableCol  1 FieldName Index 
+# TableCol  1 Units     NA 
+# TableCol  2 ColHeader SegId 
+# TableCol  2 FieldName Segmentation Id
+# TableCol  2 Units     NA
+# TableCol  3 ColHeader NVertices 
+# TableCol  3 FieldName Number of Vertices
+# TableCol  3 Units     unitless
+# TableCol  4 ColHeader Area_mm2
+# TableCol  4 FieldName Area
+# TableCol  4 Units     mm^2
+# TableCol  5 ColHeader StructName
+# TableCol  5 FieldName Structure Name
+# TableCol  5 Units     NA
+# TableCol  6 ColHeader Mean 
+# TableCol  6 FieldName Intensity Mean
+# TableCol  6 Units     unknown
+# TableCol  7 ColHeader StdDev
+# TableCol  7 FieldName Intensity StdDev
+# TableCol  7 Units     unknown
+# TableCol  8 ColHeader Min
+# TableCol  8 FieldName Intensity Min
+# TableCol  8 Units     unknown
+# TableCol  9 ColHeader Max
+# TableCol  9 FieldName Intensity Max
+# TableCol  9 Units     unknown
+# TableCol 10 ColHeader Range
+# TableCol 10 FieldName Intensity Range
+# TableCol 10 Units     unknown
+# TableCol 11 ColHeader SNR
+# TableCol 11 FieldName Intensity SNR
+# TableCol 11 Units     none
+# NRows 35 
+# NTableCols 11 
+# ColHeaders  Index SegId NVertices Area_mm2 StructName Mean StdDev Min Max Range SNR  
+  1 2000      9144     5663.0  unknown                            0.0000     0.0000     0.0000     0.0000     0.0000       -nan 
+  2 2001      1740     1191.9  bankssts                          19.4838     4.6373     2.2447    30.9063    28.6616     4.2016 
+  3 2002      1401     1008.4  caudalanteriorcingulate           20.0294     5.3375     3.4914    34.0321    30.5407     3.7526 
+  4 2003      5346     3690.9  caudalmiddlefrontal               16.7458     4.2875    -3.0851    28.9214    32.0065     3.9057 
+  5 2005      2454     1817.7  cuneus                            13.2021     4.6043   -11.1556    27.2472    38.4029     2.8673 
+  6 2006       649      398.8  entorhinal                        13.8208     7.8270   -11.6444    34.4818    46.1263     1.7658 
+  7 2007      4880     3520.6  fusiform                          18.6336     5.3780   -19.4960    36.1390    55.6350     3.4648 
+  8 2008      9114     6347.7  inferiorparietal                  17.2626     5.0027   -15.8659    29.4950    45.3609     3.4507 
+  9 2009      5616     4122.3  inferiortemporal                  19.9957     5.4455    -9.9628    36.4092    46.3719     3.6720 
+ 10 2010      1804     1273.1  isthmuscingulate                  17.9513     5.0539    -5.6632    34.5332    40.1965     3.5520 
+ 11 2011      9663     6702.5  lateraloccipital                  13.8630     5.0978   -29.2109    36.1627    65.3736     2.7194 
+ 12 2012      4773     3445.9  lateralorbitofrontal              19.7408     6.6611   -39.9620    35.6972    75.6592     2.9636 
+ 13 2013      4491     3174.0  lingual                           14.8624     5.2542    -2.8908    34.6842    37.5751     2.8287 
+ 14 2014      4114     2936.0  medialorbitofrontal               18.6482     8.0896   -26.4463    35.7474    62.1937     2.3052 
+ 15 2015      6398     4574.7  middletemporal                    19.1294     5.2396    -6.0423    33.5081    39.5504     3.6509 
+ 16 2016      1037      673.9  parahippocampal                   19.3777     5.2206    -7.9718    35.5262    43.4981     3.7118 
+ 17 2017      2793     1776.1  paracentral                       13.8803     6.0827   -14.7506    28.7945    43.5452     2.2819 
+ 18 2018      1986     1396.3  parsopercularis                   18.8106     4.8046    -0.7046    32.2379    32.9425     3.9151 
+ 19 2019      1607     1176.2  parsorbitalis                     18.6342     5.5417    -4.6330    32.4997    37.1327     3.3626 
+ 20 2020      2291     1646.1  parstriangularis                  17.7503     5.3224    -2.3922    33.8049    36.1970     3.3350 
+ 21 2021      2123     1692.7  pericalcarine                     11.8346     4.3765   -20.2644    24.6314    44.8958     2.7041 
+ 22 2022      7232     4731.8  postcentral                       12.9312     5.4575    -4.9575    34.5510    39.5085     2.3694 
+ 23 2023      2267     1704.3  posteriorcingulate                19.0814     5.5822    -0.6464    34.5324    35.1788     3.4183 
+ 24 2024      9611     6295.1  precentral                        13.1915     5.9366   -24.8792    31.9831    56.8623     2.2221 
+ 25 2025      6595     4615.1  precuneus                         17.4784     4.5305    -8.6433    30.8837    39.5270     3.8580 
+ 26 2026      1139      820.8  rostralanteriorcingulate          20.3415     5.3817     4.5934    36.5471    31.9537     3.7798 
+ 27 2027     10242     7377.4  rostralmiddlefrontal              17.9033     5.0476   -16.5758    33.2548    49.8306     3.5469 
+ 28 2028     15120    10138.4  superiorfrontal                   17.5619     4.7709    -3.6469    36.0373    39.6842     3.6811 
+ 29 2029      9921     6624.8  superiorparietal                  14.8438     4.5348    -8.6437    27.7035    36.3472     3.2733 
+ 30 2030      6361     4206.7  superiortemporal                  19.0949     4.7939    -5.8178    34.2260    40.0438     3.9831 
+ 31 2031      6116     4274.9  supramarginal                     17.9933     4.5351    -3.7940    30.9056    34.6996     3.9676 
+ 32 2032       577      442.1  frontalpole                       16.7263     5.6835    -1.7196    27.7312    29.4508     2.9430 
+ 33 2033       561      429.1  temporalpole                      17.1345     7.7300    -7.9820    34.2060    42.1880     2.2166 
+ 34 2034       481      314.4  transversetemporal                14.5932     4.5837    -2.1924    24.9925    27.1849     3.1837 
+ 35 2035      4088     2739.8  insula                            16.2893     7.0924   -43.3531    43.5489    86.9020     2.2967 

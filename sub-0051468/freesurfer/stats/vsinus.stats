@@ -1,1 +1,60 @@
-../../../.git/annex/objects/pW/Gm/MD5E-s3094--5c698472260f056da37613a24ef69d85/MD5E-s3094--5c698472260f056da37613a24ef69d85
+# Title Segmentation Statistics 
+# 
+# generating_program mri_segstats
+# cvs_version 8.0.0
+# cmdline mri_segstats --i /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-11-sub-0051468/ds/outputs/.fs_staging/sub-0051468/mri/nu.mgz --seg /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-11-sub-0051468/ds/outputs/.fs_staging/sub-0051468/mri/vsinus.mgz --sum /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-11-sub-0051468/ds/outputs/.fs_staging/sub-0051468/stats/vsinus.stats --subject sub-0051468 --etiv 
+# sysname  Linux
+# hostname node3311
+# machine  x86_64
+# user     yibei
+# anatomy_type volume
+# 
+# SUBJECTS_DIR /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-11-sub-0051468/ds/outputs/.fs_staging
+# subjectname sub-0051468
+# Measure EstimatedTotalIntraCranialVol, eTIV, Estimated Total Intracranial Volume, 1944198.647910, mm^3
+# SegVolFile /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-11-sub-0051468/ds/outputs/.fs_staging/sub-0051468/mri/vsinus.mgz 
+# SegVolFileTimeStamp  2026/08/27 03:40:30 
+# InVolFile  /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-11-sub-0051468/ds/outputs/.fs_staging/sub-0051468/mri/nu.mgz 
+# InVolFileTimeStamp  2026/08/27 03:38:50 
+# InVolFrame 0 
+# ExcludeSegId 0 
+# Only reporting non-empty segmentations
+# VoxelVolume_mm3 1 
+# TableCol  1 ColHeader Index 
+# TableCol  1 FieldName Index 
+# TableCol  1 Units     NA 
+# TableCol  2 ColHeader SegId 
+# TableCol  2 FieldName Segmentation Id
+# TableCol  2 Units     NA
+# TableCol  3 ColHeader NVoxels 
+# TableCol  3 FieldName Number of Voxels
+# TableCol  3 Units     unitless
+# TableCol  4 ColHeader Volume_mm3
+# TableCol  4 FieldName Volume
+# TableCol  4 Units     mm^3
+# TableCol  5 ColHeader StructName
+# TableCol  5 FieldName Structure Name
+# TableCol  5 Units     NA
+# TableCol  6 ColHeader Mean 
+# TableCol  6 FieldName Intensity Mean
+# TableCol  6 Units     unknown
+# TableCol  7 ColHeader StdDev
+# TableCol  7 FieldName Intensity StdDev
+# TableCol  7 Units     unknown
+# TableCol  8 ColHeader Min
+# TableCol  8 FieldName Intensity Min
+# TableCol  8 Units     unknown
+# TableCol  9 ColHeader Max
+# TableCol  9 FieldName Intensity Max
+# TableCol  9 Units     unknown
+# TableCol 10 ColHeader Range
+# TableCol 10 FieldName Intensity Range
+# TableCol 10 Units     unknown
+# NRows 5 
+# NTableCols 10 
+# ColHeaders  Index SegId NVoxels Volume_mm3 StructName Mean StdDev Min Max Range  
+  1 6111      3907     3907.0  Left-Transverse-Sinus             77.0824     9.7073    44.0000   115.0000    71.0000 
+  2 6112      2761     2761.0  Right-Transverse-Sinus            73.7095    10.1318    44.0000   105.0000    61.0000 
+  3 6115      1006     1006.0  Straight-Sinus                    76.1342     8.3447    59.0000   106.0000    47.0000 
+  4 6116      3337     3337.0  Superior-Sinus-P                  86.7875     9.0320    58.0000   111.0000    53.0000 
+  5 6117      6489     6489.0  Superior-Sinus-D                  87.8499     9.0819    56.0000   119.0000    63.0000 

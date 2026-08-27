@@ -1,1 +1,136 @@
-../../../.git/annex/objects/Gz/K3/MD5E-s11392--8b71701c0d49d73d239f93dae4938d4b/MD5E-s11392--8b71701c0d49d73d239f93dae4938d4b
+# Title Segmentation Statistics 
+# 
+# generating_program mri_segstats
+# cvs_version 8.0.0
+# cmdline mri_segstats --seed 1234 --seg mri/wmparc.mgz --sum stats/wmparc.stats --pv mri/norm.mgz --excludeid 0 --brainmask mri/brainmask.mgz --in mri/norm.mgz --in-intensity-name norm --in-intensity-units MR --subject sub-0051490 --surf-wm-vol --ctab /opt/freesurfer-8.0.0/WMParcStatsLUT.txt --etiv --stiv /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-33-sub-0051490/ds/outputs/.fs_staging/sub-0051490/stats/synthseg.tiv.dat 
+# sysname  Linux
+# hostname node3311
+# machine  x86_64
+# user     yibei
+# anatomy_type volume
+# 
+# SUBJECTS_DIR /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-33-sub-0051490/ds/outputs/.fs_staging
+# subjectname sub-0051490
+# BrainVolStatsFixed-NotNeeded because voxelvolume=1mm3
+# Measure VentricleChoroidVol, VentricleChoroidVol, Volume of ventricles and choroid plexus, 15924.000000, mm^3
+# Measure lhCerebralWhiteMatter, lhCerebralWhiteMatterVol, Left hemisphere cerebral white matter volume, 277986.500000, mm^3
+# Measure rhCerebralWhiteMatter, rhCerebralWhiteMatterVol, Right hemisphere cerebral white matter volume, 275271.500000, mm^3
+# Measure CerebralWhiteMatter, CerebralWhiteMatterVol, Total cerebral white matter volume, 553258.000000, mm^3
+# Measure Mask, MaskVol, Mask Volume, 1619629.000000, mm^3
+# Measure EstimatedTotalIntraCranialVol, eTIV, Estimated Total Intracranial Volume, 1660167.730254, mm^3
+# Measure SegmentedTotalIntraCranialVol, sTIV, Segmented Total Intracranial Volume, 0.000000, mm^3
+# SegVolFile mri/wmparc.mgz 
+# SegVolFileTimeStamp  2026/08/27 10:44:23 
+# ColorTable /opt/freesurfer-8.0.0/WMParcStatsLUT.txt 
+# ColorTableTimeStamp 2025/02/04 01:03:44 
+# InVolFile  mri/norm.mgz 
+# InVolFileTimeStamp  2026/08/27 09:33:15 
+# InVolFrame 0 
+# PVVolFile  mri/norm.mgz 
+# PVVolFileTimeStamp  2026/08/27 09:33:15 
+# ExcludeSegId 0 
+# Only reporting non-empty segmentations
+# VoxelVolume_mm3 1 
+# TableCol  1 ColHeader Index 
+# TableCol  1 FieldName Index 
+# TableCol  1 Units     NA 
+# TableCol  2 ColHeader SegId 
+# TableCol  2 FieldName Segmentation Id
+# TableCol  2 Units     NA
+# TableCol  3 ColHeader NVoxels 
+# TableCol  3 FieldName Number of Voxels
+# TableCol  3 Units     unitless
+# TableCol  4 ColHeader Volume_mm3
+# TableCol  4 FieldName Volume
+# TableCol  4 Units     mm^3
+# TableCol  5 ColHeader StructName
+# TableCol  5 FieldName Structure Name
+# TableCol  5 Units     NA
+# TableCol  6 ColHeader normMean 
+# TableCol  6 FieldName Intensity normMean
+# TableCol  6 Units     MR
+# TableCol  7 ColHeader normStdDev
+# TableCol  7 FieldName Intensity normStdDev
+# TableCol  7 Units     MR
+# TableCol  8 ColHeader normMin
+# TableCol  8 FieldName Intensity normMin
+# TableCol  8 Units     MR
+# TableCol  9 ColHeader normMax
+# TableCol  9 FieldName Intensity normMax
+# TableCol  9 Units     MR
+# TableCol 10 ColHeader normRange
+# TableCol 10 FieldName Intensity normRange
+# TableCol 10 Units     MR
+# NRows 70 
+# NTableCols 10 
+# ColHeaders  Index SegId NVoxels Volume_mm3 StructName normMean normStdDev normMin normMax normRange  
+  1 3001      3900     3851.2  wm-lh-bankssts                   102.4915     3.8248    87.0000   114.0000    27.0000 
+  2 3002      3442     3331.6  wm-lh-caudalanteriorcingulate    101.3483     4.8986    83.0000   114.0000    31.0000 
+  3 3003      8235     8273.5  wm-lh-caudalmiddlefrontal         98.7628     3.9354    84.0000   110.0000    26.0000 
+  4 3005      2717     2749.7  wm-lh-cuneus                      98.6846     4.4819    77.0000   112.0000    35.0000 
+  5 3006      1097     1083.9  wm-lh-entorhinal                  89.7675     8.2568    52.0000   106.0000    54.0000 
+  6 3007      8154     7951.9  wm-lh-fusiform                    96.9032     5.8309    67.0000   114.0000    47.0000 
+  7 3008      9167     9266.9  wm-lh-inferiorparietal           102.1066     4.7495    85.0000   118.0000    33.0000 
+  8 3009      8125     8234.3  wm-lh-inferiortemporal           100.0769     6.2596    75.0000   115.0000    40.0000 
+  9 3010      4794     4856.8  wm-lh-isthmuscingulate           105.4647     4.4759    74.0000   118.0000    44.0000 
+ 10 3011     16111    16147.0  wm-lh-lateraloccipital            98.0977     6.3898    60.0000   119.0000    59.0000 
+ 11 3012      7645     7717.2  wm-lh-lateralorbitofrontal       102.1460     5.2387    71.0000   118.0000    47.0000 
+ 12 3013      5503     5399.1  wm-lh-lingual                     95.2341     5.8631    51.0000   110.0000    59.0000 
+ 13 3014      3985     3923.3  wm-lh-medialorbitofrontal         98.9167     6.2167    68.0000   119.0000    51.0000 
+ 14 3015      6369     6657.5  wm-lh-middletemporal             104.0529     4.9269    86.0000   118.0000    32.0000 
+ 15 3016      1859     1931.2  wm-lh-parahippocampal             96.6810     5.7823    69.0000   110.0000    41.0000 
+ 16 3017      5182     5239.0  wm-lh-paracentral                100.6355     3.8952    86.0000   114.0000    28.0000 
+ 17 3018      3884     3923.0  wm-lh-parsopercularis            104.0749     4.4442    88.0000   117.0000    29.0000 
+ 18 3019      1194     1268.0  wm-lh-parsorbitalis              106.2563     4.4260    91.0000   119.0000    28.0000 
+ 19 3020      4242     4299.5  wm-lh-parstriangularis           104.2836     4.6115    86.0000   117.0000    31.0000 
+ 20 3021      3721     3589.4  wm-lh-pericalcarine               92.6039     7.5599    38.0000   107.0000    69.0000 
+ 21 3022      7595     7994.0  wm-lh-postcentral                101.8671     6.6587    84.0000   121.0000    37.0000 
+ 22 3023      5399     5336.6  wm-lh-posteriorcingulate         103.3719     4.5797    86.0000   115.0000    29.0000 
+ 23 3024     17848    17900.4  wm-lh-precentral                  99.1927     5.5873    82.0000   118.0000    36.0000 
+ 24 3025      9331     9387.3  wm-lh-precuneus                  103.2037     5.5870    53.0000   115.0000    62.0000 
+ 25 3026      2546     2480.0  wm-lh-rostralanteriorcingulate   100.4756     6.1872    73.0000   141.0000    68.0000 
+ 26 3027     13458    13557.6  wm-lh-rostralmiddlefrontal       100.7350     4.2029    85.0000   113.0000    28.0000 
+ 27 3028     21596    21861.6  wm-lh-superiorfrontal             99.1172     4.2838    84.0000   111.0000    27.0000 
+ 28 3029     12780    12828.8  wm-lh-superiorparietal           100.5176     4.0882    79.0000   113.0000    34.0000 
+ 29 3030     10444    10784.9  wm-lh-superiortemporal           104.6342     5.2812    84.0000   121.0000    37.0000 
+ 30 3031     11530    11792.3  wm-lh-supramarginal              105.4683     5.0535    88.0000   122.0000    34.0000 
+ 31 3032       290      290.8  wm-lh-frontalpole                 98.9241     4.7739    87.0000   109.0000    22.0000 
+ 32 3033       705      733.2  wm-lh-temporalpole                88.6028     5.7511    70.0000   103.0000    33.0000 
+ 33 3034       923      948.7  wm-lh-transversetemporal         100.7985     5.1634    88.0000   115.0000    27.0000 
+ 34 3035     11162    10982.7  wm-lh-insula                      99.6029     5.6190    45.0000   117.0000    72.0000 
+ 35 4001      2564     2553.8  wm-rh-bankssts                   100.5983     3.9012    86.0000   112.0000    26.0000 
+ 36 4002      2823     2788.6  wm-rh-caudalanteriorcingulate    103.1020     4.8267    87.0000   115.0000    28.0000 
+ 37 4003      7452     7550.9  wm-rh-caudalmiddlefrontal         97.0105     3.2714    84.0000   107.0000    23.0000 
+ 38 4005      3561     3536.3  wm-rh-cuneus                     100.8133     4.6986    86.0000   112.0000    26.0000 
+ 39 4006       931      916.3  wm-rh-entorhinal                  87.2685     7.9372    62.0000   102.0000    40.0000 
+ 40 4007      6863     6795.1  wm-rh-fusiform                    94.2616     6.1714    63.0000   111.0000    48.0000 
+ 41 4008     13307    13455.7  wm-rh-inferiorparietal           101.7887     4.8389    79.0000   119.0000    40.0000 
+ 42 4009      6979     7003.9  wm-rh-inferiortemporal            97.2629     6.6203    70.0000   112.0000    42.0000 
+ 43 4010      3847     3857.6  wm-rh-isthmuscingulate           102.8755     4.6736    64.0000   114.0000    50.0000 
+ 44 4011     13814    13868.5  wm-rh-lateraloccipital           100.2660     5.0356    72.0000   116.0000    44.0000 
+ 45 4012      7369     7278.8  wm-rh-lateralorbitofrontal        98.9304     5.3026    77.0000   110.0000    33.0000 
+ 46 4013      7068     7070.0  wm-rh-lingual                     95.4905     5.0908    56.0000   112.0000    56.0000 
+ 47 4014      4316     4333.7  wm-rh-medialorbitofrontal        100.0241     5.6336    73.0000   113.0000    40.0000 
+ 48 4015      7365     7597.4  wm-rh-middletemporal             100.8099     5.2448    79.0000   117.0000    38.0000 
+ 49 4016      1708     1762.8  wm-rh-parahippocampal             95.2594     5.2642    73.0000   109.0000    36.0000 
+ 50 4017      5693     5729.8  wm-rh-paracentral                 98.8823     4.0879    85.0000   109.0000    24.0000 
+ 51 4018      4257     4244.1  wm-rh-parsopercularis            100.2934     4.0107    85.0000   112.0000    27.0000 
+ 52 4019      1585     1651.1  wm-rh-parsorbitalis              103.1703     5.0682    88.0000   116.0000    28.0000 
+ 53 4020      4534     4630.2  wm-rh-parstriangularis           102.4491     4.6459    86.0000   115.0000    29.0000 
+ 54 4021      5228     5043.7  wm-rh-pericalcarine               95.2502     5.5057    56.0000   111.0000    55.0000 
+ 55 4022      8456     8817.3  wm-rh-postcentral                100.0920     5.1120    83.0000   116.0000    33.0000 
+ 56 4023      4913     4855.5  wm-rh-posteriorcingulate         101.8787     4.4698    86.0000   113.0000    27.0000 
+ 57 4024     17884    17957.1  wm-rh-precentral                  98.3108     4.5755    83.0000   114.0000    31.0000 
+ 58 4025      9192     9162.6  wm-rh-precuneus                  101.9891     4.5266    79.0000   115.0000    36.0000 
+ 59 4026      1961     1919.3  wm-rh-rostralanteriorcingulate   103.8205     5.2667    83.0000   116.0000    33.0000 
+ 60 4027     14896    15123.9  wm-rh-rostralmiddlefrontal       100.2005     4.1252    84.0000   115.0000    31.0000 
+ 61 4028     21320    21647.4  wm-rh-superiorfrontal            100.2408     4.2911    84.0000   113.0000    29.0000 
+ 62 4029     12011    12088.2  wm-rh-superiorparietal           101.8855     4.5207    82.0000   117.0000    35.0000 
+ 63 4030      8613     8854.9  wm-rh-superiortemporal           103.5464     5.1424    84.0000   118.0000    34.0000 
+ 64 4031      9854     9908.8  wm-rh-supramarginal              103.6428     4.6535    86.0000   117.0000    31.0000 
+ 65 4032       400      425.9  wm-rh-frontalpole                101.0100     5.2233    87.0000   112.0000    25.0000 
+ 66 4033       947      949.9  wm-rh-temporalpole                89.8427     6.1295    73.0000   104.0000    31.0000 
+ 67 4034       662      641.8  wm-rh-transversetemporal          99.1224     5.3705    85.0000   114.0000    29.0000 
+ 68 4035     11858    11654.8  wm-rh-insula                      97.9058     5.8871    48.0000   116.0000    68.0000 
+ 69 5001     40540    40836.9  Left-UnsegmentedWhiteMatter      101.4798     5.0727    33.0000   118.0000    85.0000 
+ 70 5002     38527    38861.0  Right-UnsegmentedWhiteMatter     101.3050     4.8049    54.0000   117.0000    63.0000 

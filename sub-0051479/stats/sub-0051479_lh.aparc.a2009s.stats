@@ -1,1 +1,135 @@
-../../.git/annex/objects/01/Zv/MD5E-s11215--53071107fa745ad98f8463cd7ab342e5/MD5E-s11215--53071107fa745ad98f8463cd7ab342e5
+# Table of FreeSurfer cortical parcellation anatomical statistics 
+# 
+# CreationTime 2026/08/27-08:49:37-GMT
+# generating_program mris_anatomical_stats
+# cvs_version 8.0.0
+# mrisurf.c-cvs_version 8.0.0
+# cmdline mris_anatomical_stats -th3 -mgz -cortex ../label/lh.cortex.label -f ../stats/lh.aparc.a2009s.stats -b -a ../label/lh.aparc.a2009s.annot -c ../label/aparc.annot.a2009s.ctab sub-0051479 lh white 
+# sysname  Linux
+# hostname node1604
+# machine  x86_64
+# user     yibei
+# 
+# SUBJECTS_DIR /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-22-sub-0051479/ds/outputs/.fs_staging
+# anatomy_type surface
+# subjectname sub-0051479
+# hemi lh
+# AnnotationFile ../label/lh.aparc.a2009s.annot
+# AnnotationFileTimeStamp 2026/08/27 08:40:52
+# Measure Cortex, NumVert, Number of Vertices, 122402, unitless
+# Measure Cortex, WhiteSurfArea, White Surface Total Area, 81340.4, mm^2
+# Measure Cortex, MeanThickness, Mean Thickness, 2.57895, mm
+# BrainVolStatsFixed-NotNeeded because voxelvolume=1mm3
+# Measure BrainSeg, BrainSegVol, Brain Segmentation Volume, 1342157.000000, mm^3
+# Measure BrainSegNotVent, BrainSegVolNotVent, Brain Segmentation Volume Without Ventricles, 1056560.000000, mm^3
+# Measure BrainSegNotVentSurf, BrainSegVolNotVentSurf, Brain Segmentation Volume Without Ventricles from Surf, 1056560.000000, mm^3
+# Measure Cortex, CortexVol, Total cortical gray matter volume, 467598.916863, mm^3
+# Measure SupraTentorial, SupraTentorialVol, Supratentorial volume, 1200665.000000, mm^3
+# Measure SupraTentorialNotVent, SupraTentorialVolNotVent, Supratentorial volume, 915068.000000, mm^3
+# Measure EstimatedTotalIntraCranialVol, eTIV, Estimated Total Intracranial Volume, 1445462.127668, mm^3
+# NTableCols 10
+# TableCol  1 ColHeader StructName
+# TableCol  1 FieldName Structure Name
+# TableCol  1 Units     NA
+# TableCol  2 ColHeader NumVert
+# TableCol  2 FieldName Number of Vertices
+# TableCol  2 Units     unitless
+# TableCol  3 ColHeader SurfArea
+# TableCol  3 FieldName Surface Area
+# TableCol  3 Units     mm^2
+# TableCol  4 ColHeader GrayVol
+# TableCol  4 FieldName Gray Matter Volume
+# TableCol  4 Units     mm^3
+# TableCol  5 ColHeader ThickAvg 
+# TableCol  5 FieldName Average Thickness
+# TableCol  5 Units     mm
+# TableCol  6 ColHeader ThickStd
+# TableCol  6 FieldName Thickness StdDev
+# TableCol  6 Units     mm 
+# TableCol  7 ColHeader MeanCurv
+# TableCol  7 FieldName Integrated Rectified Mean Curvature
+# TableCol  7 Units     mm^-1
+# TableCol  8 ColHeader GausCurv 
+# TableCol  8 FieldName Integrated Rectified Gaussian Curvature
+# TableCol  8 Units     mm^-2
+# TableCol  9 ColHeader  FoldInd
+# TableCol  9 FieldName  Folding Index 
+# TableCol  9 Units      unitless 
+# TableCol 10 ColHeader CurvInd
+# TableCol 10 FieldName Intrinsic Curvature Index
+# TableCol 10 Units     unitless
+# ColHeaders StructName NumVert SurfArea GrayVol ThickAvg ThickStd MeanCurv GausCurv FoldInd CurvInd
+G_and_S_frontomargin                        963    682   1927  2.648 0.589     0.129     0.026       11     1.1
+G_and_S_occipital_inf                      1788   1122   2595  2.073 0.589     0.123     0.031       23     2.1
+G_and_S_paracentral                        1790   1044   2357  2.060 0.559     0.128     0.044       20     3.2
+G_and_S_subcentral                         1279    839   2903  2.931 0.406     0.124     0.028       15     1.3
+G_and_S_transv_frontopol                    696    486   1732  2.705 0.577     0.155     0.039       13     1.0
+G_and_S_cingul-Ant                         2125   1562   4642  2.790 0.554     0.132     0.030       33     2.9
+G_and_S_cingul-Mid-Ant                     1004    720   2072  2.782 0.499     0.111     0.018        8     0.8
+G_and_S_cingul-Mid-Post                    1346    919   2549  2.702 0.391     0.112     0.025       11     1.4
+G_cingul-Post-dorsal                        603    412   1719  3.187 0.485     0.131     0.032        8     0.7
+G_cingul-Post-ventral                       302    200    698  2.951 0.624     0.117     0.032        3     0.3
+G_cuneus                                   2011   1366   2260  1.561 0.422     0.155     0.043       30     4.1
+G_front_inf-Opercular                      1170    790   3402  3.161 0.393     0.120     0.029       19     1.1
+G_front_inf-Orbital                         341    234   1017  3.107 0.445     0.117     0.030        4     0.3
+G_front_inf-Triangul                       1313    883   3687  3.061 0.427     0.142     0.033       21     1.9
+G_front_middle                             3686   2434   9928  2.989 0.552     0.131     0.033       61     4.5
+G_front_sup                                6957   4633  18442  3.215 0.568     0.131     0.036       97     9.3
+G_Ins_lg_and_S_cent_ins                     669    463   1567  3.236 0.887     0.126     0.038        8     0.9
+G_insular_short                             700    493   2635  3.872 0.681     0.126     0.039        9     1.1
+G_occipital_middle                         2148   1340   3833  2.340 0.591     0.127     0.033       27     2.7
+G_occipital_sup                            1744   1170   2133  1.797 0.561     0.156     0.043       30     3.4
+G_oc-temp_lat-fusifor                      1913   1295   4678  2.779 0.588     0.121     0.029       27     2.1
+G_oc-temp_med-Lingual                      3278   2126   4225  1.749 0.663     0.132     0.035       41     4.6
+G_oc-temp_med-Parahip                      1506    863   3206  2.793 0.884     0.079     0.021       11     1.1
+G_orbital                                  2180   1569   6842  3.289 0.548     0.140     0.038       40     3.2
+G_pariet_inf-Angular                       2578   1650   5929  2.818 0.461     0.128     0.034       38     3.2
+G_pariet_inf-Supramar                      2264   1482   5628  3.009 0.476     0.121     0.027       28     2.2
+G_parietal_sup                             3845   2270   6876  2.412 0.536     0.113     0.033       47     4.7
+G_postcentral                              2561   1364   3040  1.892 0.525     0.103     0.034       25     3.3
+G_precentral                               2947   1542   5823  2.845 0.749     0.121     0.050       50     5.6
+G_precuneus                                3011   1904   6402  2.645 0.495     0.133     0.034       49     3.8
+G_rectus                                    723    498   2388  3.242 0.676     0.125     0.028       11     0.9
+G_subcallosal                               585    341    733  1.882 1.071     0.119     0.053       17     1.0
+G_temp_sup-G_T_transv                       671    419   1505  2.877 0.343     0.124     0.028        9     0.7
+G_temp_sup-Lateral                         2076   1363   6956  3.374 0.680     0.125     0.028       29     2.2
+G_temp_sup-Plan_polar                       512    358   1423  3.556 0.737     0.067     0.011        1     0.2
+G_temp_sup-Plan_tempo                       941    629   1828  2.737 0.332     0.082     0.013        4     0.5
+G_temporal_inf                             2049   1458   5872  2.986 0.692     0.135     0.042       38     3.5
+G_temporal_middle                          2230   1574   7067  3.191 0.726     0.124     0.029       29     2.7
+Lat_Fis-ant-Horizont                        275    189    460  2.756 0.227     0.108     0.017        2     0.2
+Lat_Fis-ant-Vertical                        421    289    690  2.788 0.417     0.107     0.018        2     0.4
+Lat_Fis-post                               1118    735   1605  2.745 0.404     0.110     0.023        7     1.2
+Pole_occipital                             2020   1400   1835  1.357 0.409     0.160     0.045       32     4.1
+Pole_temporal                              1300    983   5777  3.703 0.791     0.136     0.039       21     1.7
+S_calcarine                                2181   1629   2483  1.776 0.629     0.140     0.031       22     3.1
+S_central                                  3293   2380   4107  2.055 0.674     0.120     0.029       24     4.4
+S_cingul-Marginalis                        1250    838   1703  2.269 0.323     0.091     0.013        5     0.9
+S_circular_insula_ant                       480    314    813  3.035 0.427     0.083     0.014        1     0.3
+S_circular_insula_inf                      1760   1118   2805  2.951 0.655     0.082     0.015        8     1.2
+S_circular_insula_sup                      1622   1086   2400  2.726 0.550     0.105     0.021        8     1.5
+S_collat_transv_ant                         688    473   1140  2.864 0.598     0.113     0.022        5     0.7
+S_collat_transv_post                        475    359    470  1.690 0.463     0.164     0.037        8     0.7
+S_front_inf                                2385   1650   3761  2.472 0.398     0.112     0.020       18     2.1
+S_front_middle                             1481   1068   2569  2.436 0.482     0.129     0.027       16     1.8
+S_front_sup                                2864   1959   4752  2.638 0.351     0.100     0.019       17     2.4
+S_interm_prim-Jensen                        258    185    625  3.355 0.621     0.136     0.031        2     0.4
+S_intrapariet_and_P_trans                  3692   2490   5104  2.303 0.398     0.107     0.020       24     3.1
+S_oc_middle_and_Lunatus                    1137    777   1196  1.884 0.386     0.133     0.028       12     1.4
+S_oc_sup_and_transversal                   1450   1031   1795  2.034 0.500     0.123     0.024       13     1.6
+S_occipital_ant                             669    450    860  2.314 0.479     0.111     0.018        4     0.5
+S_oc-temp_lat                               977    652   1513  2.648 0.343     0.102     0.020        5     0.8
+S_oc-temp_med_and_Lingual                  2234   1538   3529  2.459 0.563     0.106     0.020       14     1.9
+S_orbital_lateral                           393    269    525  2.316 0.443     0.106     0.023        2     0.4
+S_orbital_med-olfact                        442    318    974  3.075 0.781     0.117     0.021        3     0.3
+S_orbital-H_Shaped                         1103    758   1986  2.660 0.516     0.114     0.022        9     1.1
+S_parieto_occipital                        1942   1311   2392  2.073 0.500     0.128     0.028       23     2.5
+S_pericallosal                             1199    754   1390  2.075 0.660     0.105     0.024       13     1.2
+S_postcentral                              2893   1938   3754  2.154 0.484     0.110     0.023       22     2.7
+S_precentral-inf-part                      1316    883   2226  2.750 0.396     0.095     0.019        6     1.0
+S_precentral-sup-part                      1486    981   2341  2.760 0.380     0.088     0.016        5     1.2
+S_suborbital                                600    429    876  2.412 0.569     0.135     0.024        7     0.8
+S_subparietal                              1044    695   1432  2.366 0.387     0.119     0.020        7     1.0
+S_temporal_inf                             1371    917   2071  2.556 0.741     0.110     0.017        9     1.1
+S_temporal_sup                             5649   3708   8694  2.566 0.389     0.089     0.015       29     3.5
+S_temporal_transverse                       429    296    556  2.316 0.567     0.108     0.016        3     0.3

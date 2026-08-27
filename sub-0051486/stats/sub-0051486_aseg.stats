@@ -1,1 +1,125 @@
-../../.git/annex/objects/0K/g1/MD5E-s9862--efbd8199bc0275ab612fbccc786c323b/MD5E-s9862--efbd8199bc0275ab612fbccc786c323b
+# Title Segmentation Statistics 
+# 
+# generating_program mri_segstats
+# cvs_version 8.0.0
+# cmdline mri_segstats --seed 1234 --seg mri/aseg.mgz --sum stats/aseg.stats --pv mri/norm.mgz --empty --brainmask mri/brainmask.mgz --brain-vol-from-seg --excludeid 0 --excl-ctxgmwm --supratent --subcortgray --in mri/norm.mgz --in-intensity-name norm --in-intensity-units MR --etiv --stiv /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-29-sub-0051486/ds/outputs/.fs_staging/sub-0051486/stats/synthseg.tiv.dat --surf-wm-vol --surf-ctx-vol --totalgray --euler --ctab /opt/freesurfer-8.0.0/ASegStatsLUT.txt --subject sub-0051486 
+# sysname  Linux
+# hostname node1618
+# machine  x86_64
+# user     yibei
+# anatomy_type volume
+# 
+# SUBJECTS_DIR /orcd/scratch/bcs/001/yibei/freesurfer-nidm_compute_aug26/job-21354333-29-sub-0051486/ds/outputs/.fs_staging
+# subjectname sub-0051486
+# BrainVolStatsFixed-NotNeeded because voxelvolume=1mm3
+# Measure BrainSeg, BrainSegVol, Brain Segmentation Volume, 1672271.000000, mm^3
+# Measure BrainSegNotVent, BrainSegVolNotVent, Brain Segmentation Volume Without Ventricles, 1343115.000000, mm^3
+# Measure VentricleChoroidVol, VentricleChoroidVol, Volume of ventricles and choroid plexus, 18506.000000, mm^3
+# Measure lhCortex, lhCortexVol, Left hemisphere cortical gray matter volume, 302338.877926, mm^3
+# Measure rhCortex, rhCortexVol, Right hemisphere cortical gray matter volume, 306450.867805, mm^3
+# Measure Cortex, CortexVol, Total cortical gray matter volume, 608789.745731, mm^3
+# Measure lhCerebralWhiteMatter, lhCerebralWhiteMatterVol, Left hemisphere cerebral white matter volume, 268023.500000, mm^3
+# Measure rhCerebralWhiteMatter, rhCerebralWhiteMatterVol, Right hemisphere cerebral white matter volume, 267813.500000, mm^3
+# Measure CerebralWhiteMatter, CerebralWhiteMatterVol, Total cerebral white matter volume, 535837.000000, mm^3
+# Measure SubCortGray, SubCortGrayVol, Subcortical gray matter volume, 72122.000000, mm^3
+# Measure TotalGray, TotalGrayVol, Total gray matter volume, 807605.745731, mm^3
+# Measure SupraTentorial, SupraTentorialVol, Supratentorial volume, 1514050.000000, mm^3
+# Measure SupraTentorialNotVent, SupraTentorialVolNotVent, Supratentorial volume, 1184894.000000, mm^3
+# Measure Mask, MaskVol, Mask Volume, 1756170.000000, mm^3
+# Measure BrainSegVol-to-eTIV, BrainSegVol-to-eTIV, Ratio of BrainSegVol to eTIV, 0.926162, unitless
+# Measure MaskVol-to-eTIV, MaskVol-to-eTIV, Ratio of MaskVol to eTIV, 0.972628, unitless
+# Measure lhSurfaceHoles, lhSurfaceHoles, Number of defect holes in lh surfaces prior to fixing, 29, unitless
+# Measure rhSurfaceHoles, rhSurfaceHoles, Number of defect holes in rh surfaces prior to fixing, 31, unitless
+# Measure SurfaceHoles, SurfaceHoles, Total number of defect holes in surfaces prior to fixing, 60, unitless
+# Measure EstimatedTotalIntraCranialVol, eTIV, Estimated Total Intracranial Volume, 1805592.086596, mm^3
+# Measure SegmentedTotalIntraCranialVol, sTIV, Segmented Total Intracranial Volume, 0.000000, mm^3
+# SegVolFile mri/aseg.mgz 
+# SegVolFileTimeStamp  2026/08/27 10:33:53 
+# ColorTable /opt/freesurfer-8.0.0/ASegStatsLUT.txt 
+# ColorTableTimeStamp 2025/02/04 01:03:44 
+# InVolFile  mri/norm.mgz 
+# InVolFileTimeStamp  2026/08/27 09:22:39 
+# InVolFrame 0 
+# PVVolFile  mri/norm.mgz 
+# PVVolFileTimeStamp  2026/08/27 09:22:39 
+# Excluding Cortical Gray and White Matter
+# ExcludeSegId 0 2 3 41 42 
+# VoxelVolume_mm3 1 
+# TableCol  1 ColHeader Index 
+# TableCol  1 FieldName Index 
+# TableCol  1 Units     NA 
+# TableCol  2 ColHeader SegId 
+# TableCol  2 FieldName Segmentation Id
+# TableCol  2 Units     NA
+# TableCol  3 ColHeader NVoxels 
+# TableCol  3 FieldName Number of Voxels
+# TableCol  3 Units     unitless
+# TableCol  4 ColHeader Volume_mm3
+# TableCol  4 FieldName Volume
+# TableCol  4 Units     mm^3
+# TableCol  5 ColHeader StructName
+# TableCol  5 FieldName Structure Name
+# TableCol  5 Units     NA
+# TableCol  6 ColHeader normMean 
+# TableCol  6 FieldName Intensity normMean
+# TableCol  6 Units     MR
+# TableCol  7 ColHeader normStdDev
+# TableCol  7 FieldName Intensity normStdDev
+# TableCol  7 Units     MR
+# TableCol  8 ColHeader normMin
+# TableCol  8 FieldName Intensity normMin
+# TableCol  8 Units     MR
+# TableCol  9 ColHeader normMax
+# TableCol  9 FieldName Intensity normMax
+# TableCol  9 Units     MR
+# TableCol 10 ColHeader normRange
+# TableCol 10 FieldName Intensity normRange
+# TableCol 10 Units     MR
+# NRows 45 
+# NTableCols 10 
+# ColHeaders  Index SegId NVoxels Volume_mm3 StructName normMean normStdDev normMin normMax normRange  
+  1   4     10732    10971.2  Left-Lateral-Ventricle            42.1850    14.3597    20.0000    99.0000    79.0000 
+  2   5       499      518.0  Left-Inf-Lat-Vent                 65.8517    12.7726    22.0000    90.0000    68.0000 
+  3   7     15532    15939.1  Left-Cerebellum-White-Matter      88.3849     6.9444    42.0000   108.0000    66.0000 
+  4   8     64213    62356.8  Left-Cerebellum-Cortex            75.2188    11.4700    15.0000   112.0000    97.0000 
+  5  10      9275     9048.1  Left-Thalamus                     92.1325     7.4611    47.0000   112.0000    65.0000 
+  6  11      4958     4644.7  Left-Caudate                      83.6963     7.2227    49.0000   103.0000    54.0000 
+  7  12      6773     6602.4  Left-Putamen                      91.6547     4.6469    65.0000   108.0000    43.0000 
+  8  13      2005     1984.7  Left-Pallidum                     99.4783     3.5376    82.0000   110.0000    28.0000 
+  9  14       854      944.8  3rd-Ventricle                     45.1628    11.4349    23.0000    79.0000    56.0000 
+ 10  15      2624     2720.4  4th-Ventricle                     39.4356    11.3609    18.0000    80.0000    62.0000 
+ 11  16     25190    24822.9  Brain-Stem                        81.5803    12.2669    29.0000   114.0000    85.0000 
+ 12  17      5171     5043.9  Left-Hippocampus                  77.0611     6.5675    45.0000   102.0000    57.0000 
+ 13  18      2025     1977.0  Left-Amygdala                     78.0227     6.5817    44.0000    97.0000    53.0000 
+ 14  24    307172   296598.8  CSF                               45.2294    23.8236     0.0000   197.0000   197.0000 
+ 15  26       835      806.4  Left-Accumbens-area               82.0263     4.2685    62.0000   102.0000    40.0000 
+ 16  28      5266     5058.5  Left-VentralDC                    94.0011     8.5317    50.0000   121.0000    71.0000 
+ 17  30         0        0.0  Left-vessel                        0.0000     0.0000     0.0000     0.0000     0.0000 
+ 18  31         0        0.0  Left-choroid-plexus                0.0000     0.0000     0.0000     0.0000     0.0000 
+ 19  43      6740     6839.2  Right-Lateral-Ventricle           47.8169    16.5676    20.0000   104.0000    84.0000 
+ 20  44       535      532.8  Right-Inf-Lat-Vent                58.4542    17.0225    22.0000    90.0000    68.0000 
+ 21  46     15995    16413.6  Right-Cerebellum-White-Matter     87.3077     6.8106    25.0000   105.0000    80.0000 
+ 22  47     62481    60850.2  Right-Cerebellum-Cortex           71.6566    11.4001    18.0000   102.0000    84.0000 
+ 23  49      8939     8672.6  Right-Thalamus                    90.9814     7.3285    41.0000   110.0000    69.0000 
+ 24  50      4962     4678.7  Right-Caudate                     86.7491     6.4369    55.0000   109.0000    54.0000 
+ 25  51      6399     6275.0  Right-Putamen                     89.5862     4.3646    72.0000   107.0000    35.0000 
+ 26  52      1978     1963.8  Right-Pallidum                    98.6537     3.4347    86.0000   115.0000    29.0000 
+ 27  53      5447     5304.8  Right-Hippocampus                 76.5836     6.5467    47.0000   101.0000    54.0000 
+ 28  54      2097     2061.3  Right-Amygdala                    77.8493     6.5081    42.0000   101.0000    59.0000 
+ 29  58       858      811.4  Right-Accumbens-area              82.4464     4.9447    63.0000   102.0000    39.0000 
+ 30  60      5134     4936.7  Right-VentralDC                   94.1860     8.5412    44.0000   127.0000    83.0000 
+ 31  62         0        0.0  Right-vessel                       0.0000     0.0000     0.0000     0.0000     0.0000 
+ 32  63         0        0.0  Right-choroid-plexus               0.0000     0.0000     0.0000     0.0000     0.0000 
+ 33  72         0        0.0  5th-Ventricle                      0.0000     0.0000     0.0000     0.0000     0.0000 
+ 34  77        17       13.8  WM-hypointensities                91.5882     6.3449    74.0000   102.0000    28.0000 
+ 35  78         0        0.0  Left-WM-hypointensities            0.0000     0.0000     0.0000     0.0000     0.0000 
+ 36  79         0        0.0  Right-WM-hypointensities           0.0000     0.0000     0.0000     0.0000     0.0000 
+ 37  80         0        0.0  non-WM-hypointensities             0.0000     0.0000     0.0000     0.0000     0.0000 
+ 38  81         0        0.0  Left-non-WM-hypointensities        0.0000     0.0000     0.0000     0.0000     0.0000 
+ 39  82         0        0.0  Right-non-WM-hypointensities       0.0000     0.0000     0.0000     0.0000     0.0000 
+ 40  85         0        0.0  Optic-Chiasm                       0.0000     0.0000     0.0000     0.0000     0.0000 
+ 41 251       872      829.6  CC_Posterior                     106.1456     9.9970    54.0000   120.0000    66.0000 
+ 42 252       507      487.4  CC_Mid_Posterior                  99.5286    12.3836    37.0000   116.0000    79.0000 
+ 43 253       890      842.0  CC_Central                        96.0607    13.0934    32.0000   116.0000    84.0000 
+ 44 254       972      978.4  CC_Mid_Anterior                   95.7593    11.5186    35.0000   127.0000    92.0000 
+ 45 255       926      912.8  CC_Anterior                      103.6825     8.5185    48.0000   140.0000    92.0000 

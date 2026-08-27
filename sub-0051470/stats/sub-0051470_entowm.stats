@@ -1,1 +1,10 @@
-../../.git/annex/objects/k5/JZ/MD5E-s459--75f47afec3f8d1444823924d6bb45f7e/MD5E-s459--75f47afec3f8d1444823924d6bb45f7e
+# Subcortical Limbic Volumetric Stats
+# Created by mri_sclimbic_seg
+# Measure EstimatedTotalIntraCranialVol, eTIV, Estimated Total Intracranial Volume, 1992028.408845, mm^3
+# NRows 4
+# NTableCols 5
+# ColHeaders Index SegId NVoxels Volume_mm3 StructName
+1      3006  1124   1151.1991    wm-lh-entorhinal
+2      3201   316    322.2191    wm-lh-gyrus-ambiens
+3      4006  1165   1181.6671    wm-rh-entorhinal
+4      4201   406    418.8290    wm-rh-gyrus-ambiens

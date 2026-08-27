@@ -1,1 +1,220 @@
-../../../.git/annex/objects/g4/xP/MD5E-s16409--a0bb7a86df13d4577bd2036b0205b3fb/MD5E-s16409--a0bb7a86df13d4577bd2036b0205b3fb
+
+Raw <mean> +- <std> (using 'lh.curv'):                -0.03078 +- 0.1633 
+       Raw Min:                                       -2.34265 at vertex 53168   
+       Raw Max:                                        0.41325 at vertex 54831   
+       Raw Curvature Calculation Type:                discrete
+       Raw Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+       Raw Total Surface Area:                     95475.47656 mm^2
+       Raw Total Number of Vertices:                    158430
+       Raw Average Vertex Area (Whole Surface):        0.60264 mm^2
+       Raw Natural Surface Integral:               -1872.57996
+       Raw Rectified Surface Integral:             11820.89746
+       Raw Positive Surface Integral:               4974.15869
+       Raw Negative Surface Integral:               6846.73828
+       Raw Mean Natural Surface Integral:             -0.01182 across 158430 (100.00%) vertices
+       Raw Mean Rectified Surface Integral:            0.07461 across 158430 (100.00%) vertices
+       Raw Mean Positive Surface Integral:             0.06590 across 75477 (47.64%) vertices
+       Raw Mean Negative Surface Integral:             0.08254 across 82953 (52.36%) vertices
+       Raw AreaNorm Natural Surface Integral:         -0.01961 across 95475.789062 (100.00%) mm^2
+       Raw AreaNorm Rectified Surface Integral:        0.12381 across 95475.789062 (100.00%) mm^2
+       Raw AreaNorm Positive Surface Integral:         0.10511 across 47321.980469 (49.56%) mm^2
+       Raw AreaNorm Negative Surface Integral:         0.14218 across 48153.843750 (50.44%) mm^2
+
+Raw <mean> +- <std> (using 'lh.sulc'):                -0.00000 +- 5.5716 
+       Raw Min:                                      -14.77163 at vertex 107435  
+       Raw Max:                                       14.76056 at vertex 52683   
+       Raw Curvature Calculation Type:                discrete
+       Raw Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+       Raw Total Surface Area:                     95475.47656 mm^2
+       Raw Total Number of Vertices:                    158430
+       Raw Average Vertex Area (Whole Surface):        0.60264 mm^2
+       Raw Natural Surface Integral:               20586.44531
+       Raw Rectified Surface Integral:            429788.71875
+       Raw Positive Surface Integral:             225187.59375
+       Raw Negative Surface Integral:             204601.14062
+       Raw Mean Natural Surface Integral:              0.12994 across 158430 (100.00%) vertices
+       Raw Mean Rectified Surface Integral:            2.71280 across 158430 (100.00%) vertices
+       Raw Mean Positive Surface Integral:             3.02521 across 74437 (46.98%) vertices
+       Raw Mean Negative Surface Integral:             2.43593 across 83993 (53.02%) vertices
+       Raw AreaNorm Natural Surface Integral:          0.21562 across 95475.789062 (100.00%) mm^2
+       Raw AreaNorm Rectified Surface Integral:        4.50155 across 95475.789062 (100.00%) mm^2
+       Raw AreaNorm Positive Surface Integral:         4.87121 across 46228.265625 (48.42%) mm^2
+       Raw AreaNorm Negative Surface Integral:         4.15454 across 49247.558594 (51.58%) mm^2
+
+K <mean> +- <std> (using 'lh.smoothwm'):               0.04854 +- 7.3716 mm^-2
+         K Min:                                      -15.45634 at vertex 130412  
+         K Max:                                     2153.86157 at vertex 87942   
+         K Curvature Calculation Type:                discrete
+         K Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+         K Total Surface Area:                     95475.47656 mm^2
+         K Total Number of Vertices:                    158430
+         K Average Vertex Area (Whole Surface):        0.60264 mm^2
+         K Natural Surface Integral:                   9.52310
+         K Rectified Surface Integral:              3789.29492
+         K Positive Surface Integral:               1899.40906
+         K Negative Surface Integral:               1889.88599
+         K Mean Natural Surface Integral:              0.00006 across 158430 (100.00%) vertices
+         K Mean Rectified Surface Integral:            0.02392 across 158430 (100.00%) vertices
+         K Mean Positive Surface Integral:             0.02594 across 73213 (46.21%) vertices
+         K Mean Negative Surface Integral:             0.02218 across 85217 (53.79%) vertices
+         K AreaNorm Natural Surface Integral:          0.00010 across 95475.789062 (100.00%) mm^2
+         K AreaNorm Rectified Surface Integral:        0.03969 across 95475.789062 (100.00%) mm^2
+         K AreaNorm Positive Surface Integral:         0.04717 across 40269.695312 (42.18%) mm^2
+         K AreaNorm Negative Surface Integral:         0.03423 across 55206.191406 (57.82%) mm^2
+
+H <mean> +- <std> (using 'lh.smoothwm'):              -0.05116 +- 0.4437 mm^-1
+         H Min:                                      -71.28268 at vertex 53168   
+         H Max:                                        8.50286 at vertex 86876   
+         H Curvature Calculation Type:                discrete
+         H Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+         H Total Surface Area:                     95475.47656 mm^2
+         H Total Number of Vertices:                    158430
+         H Average Vertex Area (Whole Surface):        0.60264 mm^2
+         H Natural Surface Integral:               -1521.76025
+         H Rectified Surface Integral:             15909.06250
+         H Positive Surface Integral:               7193.65137
+         H Negative Surface Integral:               8715.41113
+         H Mean Natural Surface Integral:             -0.00961 across 158430 (100.00%) vertices
+         H Mean Rectified Surface Integral:            0.10042 across 158430 (100.00%) vertices
+         H Mean Positive Surface Integral:             0.08634 across 83322 (52.59%) vertices
+         H Mean Negative Surface Integral:             0.11604 across 75108 (47.41%) vertices
+         H AreaNorm Natural Surface Integral:         -0.01594 across 95475.789062 (100.00%) mm^2
+         H AreaNorm Rectified Surface Integral:        0.16663 across 95475.789062 (100.00%) mm^2
+         H AreaNorm Positive Surface Integral:         0.13503 across 53276.363281 (55.80%) mm^2
+         H AreaNorm Negative Surface Integral:         0.20653 across 42199.207031 (44.20%) mm^2
+
+k1 <mean> +- <std> (using 'lh.smoothwm'):             -0.11035 +- 0.8172 mm^-1
+        k1 Min:                                     -127.16382 at vertex 53168   
+        k1 Max:                                       15.27025 at vertex 86876   
+        k1 Curvature Calculation Type:                discrete
+        k1 Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+        k1 Total Surface Area:                     95475.47656 mm^2
+        k1 Total Number of Vertices:                    158430
+        k1 Average Vertex Area (Whole Surface):        0.60264 mm^2
+        k1 Natural Surface Integral:               -4144.60352
+        k1 Rectified Surface Integral:             33360.65625
+        k1 Positive Surface Integral:              14608.02539
+        k1 Negative Surface Integral:              18752.62891
+        k1 Mean Natural Surface Integral:             -0.02616 across 158430 (100.00%) vertices
+        k1 Mean Rectified Surface Integral:            0.21057 across 158430 (100.00%) vertices
+        k1 Mean Positive Surface Integral:             0.17532 across 83322 (52.59%) vertices
+        k1 Mean Negative Surface Integral:             0.24968 across 75108 (47.41%) vertices
+        k1 AreaNorm Natural Surface Integral:         -0.04341 across 95475.789062 (100.00%) mm^2
+        k1 AreaNorm Rectified Surface Integral:        0.34941 across 95475.789062 (100.00%) mm^2
+        k1 AreaNorm Positive Surface Integral:         0.27419 across 53276.363281 (55.80%) mm^2
+        k1 AreaNorm Negative Surface Integral:         0.44438 across 42199.207031 (44.20%) mm^2
+
+k2 <mean> +- <std> (using 'lh.smoothwm'):              0.00803 +- 0.1445 mm^-1
+        k2 Min:                                      -17.45375 at vertex 87942   
+        k2 Max:                                        1.86258 at vertex 95310   
+        k2 Curvature Calculation Type:                discrete
+        k2 Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+        k2 Total Surface Area:                     95475.47656 mm^2
+        k2 Total Number of Vertices:                    158430
+        k2 Average Vertex Area (Whole Surface):        0.60264 mm^2
+        k2 Natural Surface Integral:                1101.08313
+        k2 Rectified Surface Integral:              7669.41797
+        k2 Positive Surface Integral:               4385.25049
+        k2 Negative Surface Integral:               3284.16724
+        k2 Mean Natural Surface Integral:              0.00695 across 158430 (100.00%) vertices
+        k2 Mean Rectified Surface Integral:            0.04841 across 158430 (100.00%) vertices
+        k2 Mean Positive Surface Integral:             0.05010 across 87537 (55.25%) vertices
+        k2 Mean Negative Surface Integral:             0.04633 across 70893 (44.75%) vertices
+        k2 AreaNorm Natural Surface Integral:          0.01153 across 95475.789062 (100.00%) mm^2
+        k2 AreaNorm Rectified Surface Integral:        0.08033 across 95475.789062 (100.00%) mm^2
+        k2 AreaNorm Positive Surface Integral:         0.08296 across 52862.324219 (55.37%) mm^2
+        k2 AreaNorm Negative Surface Integral:         0.07707 across 42613.566406 (44.63%) mm^2
+
+S <mean> +- <std> (using 'lh.smoothwm'):               0.60396 +- 44.1111 mm^-2
+         S Min:                                        0.00000 at vertex 456     
+         S Max:                                    12490.80469 at vertex 53168   
+         S Curvature Calculation Type:                discrete
+         S Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+         S Total Surface Area:                     95475.47656 mm^2
+         S Total Number of Vertices:                    158430
+         S Average Vertex Area (Whole Surface):        0.60264 mm^2
+         S Natural Surface Integral:               24577.03516
+         S Rectified Surface Integral:             24577.03516
+         S Positive Surface Integral:              24577.03516
+         S Negative Surface Integral:                  0.00000
+         S Mean Natural Surface Integral:              0.15513 across 158430 (100.00%) vertices
+         S Mean Rectified Surface Integral:            0.15513 across 158430 (100.00%) vertices
+         S Mean Positive Surface Integral:             0.15513 across 158430 (100.00%) vertices
+         S Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+         S AreaNorm Natural Surface Integral:          0.25742 across 95475.789062 (100.00%) mm^2
+         S AreaNorm Rectified Surface Integral:        0.25742 across 95475.789062 (100.00%) mm^2
+         S AreaNorm Positive Surface Integral:         0.25742 across 95475.789062 (100.00%) mm^2
+         S AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+C <mean> +- <std> (using 'lh.smoothwm'):               0.30938 +- 0.5048 mm^-2
+         C Min:                                        0.00533 at vertex 156604  
+         C Max:                                       90.57550 at vertex 53168   
+         C Curvature Calculation Type:                discrete
+         C Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+         C Total Surface Area:                     95475.47656 mm^2
+         C Total Number of Vertices:                    158430
+         C Average Vertex Area (Whole Surface):        0.60264 mm^2
+         C Natural Surface Integral:               24639.54297
+         C Rectified Surface Integral:             24639.54297
+         C Positive Surface Integral:              24639.54297
+         C Negative Surface Integral:                  0.00000
+         C Mean Natural Surface Integral:              0.15552 across 158430 (100.00%) vertices
+         C Mean Rectified Surface Integral:            0.15552 across 158430 (100.00%) vertices
+         C Mean Positive Surface Integral:             0.15552 across 158430 (100.00%) vertices
+         C Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+         C AreaNorm Natural Surface Integral:          0.25807 across 95475.789062 (100.00%) mm^2
+         C AreaNorm Rectified Surface Integral:        0.25807 across 95475.789062 (100.00%) mm^2
+         C AreaNorm Positive Surface Integral:         0.25807 across 95475.789062 (100.00%) mm^2
+         C AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+BE <mean> +- <std> (using 'lh.smoothwm'):              0.70099 +- 58.4113 mm^-2
+        BE Min:                                        0.00006 at vertex 156604  
+        BE Max:                                    16407.84375 at vertex 53168   
+        BE Curvature Calculation Type:                discrete
+        BE Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+        BE Total Surface Area:                     95475.47656 mm^2
+        BE Total Number of Vertices:                    158430
+        BE Average Vertex Area (Whole Surface):        0.60264 mm^2
+        BE Natural Surface Integral:               24595.30859
+        BE Rectified Surface Integral:             24595.30859
+        BE Positive Surface Integral:              24595.30859
+        BE Negative Surface Integral:                  0.00000
+        BE Mean Natural Surface Integral:              0.15524 across 158430 (100.00%) vertices
+        BE Mean Rectified Surface Integral:            0.15524 across 158430 (100.00%) vertices
+        BE Mean Positive Surface Integral:             0.15524 across 158430 (100.00%) vertices
+        BE Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+        BE AreaNorm Natural Surface Integral:          0.25761 across 95475.789062 (100.00%) mm^2
+        BE AreaNorm Rectified Surface Integral:        0.25761 across 95475.789062 (100.00%) mm^2
+        BE AreaNorm Positive Surface Integral:         0.25761 across 95475.789062 (100.00%) mm^2
+        BE AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+FI <mean> +- <std> (using 'lh.smoothwm'):              0.58932 +- 50.2840 mm^-2
+        FI Min:                                        0.00000 at vertex 456     
+        FI Max:                                    14212.11719 at vertex 53168   
+        FI Curvature Calculation Type:                discrete
+        FI Mean Vertex Separation (Whole Surface):     0.83927 +- 0.14403 mm
+        FI Total Surface Area:                     95475.47656 mm^2
+        FI Total Number of Vertices:                    158430
+        FI Average Vertex Area (Whole Surface):        0.60264 mm^2
+        FI Natural Surface Integral:               19598.58984
+        FI Rectified Surface Integral:             19598.58984
+        FI Positive Surface Integral:              19598.58984
+        FI Negative Surface Integral:                  0.00000
+        FI Mean Natural Surface Integral:              0.12371 across 158430 (100.00%) vertices
+        FI Mean Rectified Surface Integral:            0.12371 across 158430 (100.00%) vertices
+        FI Mean Positive Surface Integral:             0.12371 across 158430 (100.00%) vertices
+        FI Mean Negative Surface Integral:             0.00000 across 0 (00.00%) vertices
+        FI AreaNorm Natural Surface Integral:          0.20527 across 95475.789062 (100.00%) mm^2
+        FI AreaNorm Rectified Surface Integral:        0.20527 across 95475.789062 (100.00%) mm^2
+        FI AreaNorm Positive Surface Integral:         0.20527 across 95475.789062 (100.00%) mm^2
+        FI AreaNorm Negative Surface Integral:         0.00000 across 0.000000 (00.00%) mm^2
+
+curv -- calculation type:                                discrete
+curv -- Folding Index (FI):                            1559.60620
+curv -- Intrinsic Curvature Index - positive (ICIp):    151.15018
+curv -- Intrinsic Curvature Index - negative (ICIn):    150.39235
+curv -- Intrinsic Curvature Index - natural  (ICIt):      0.75782
+
+Mean across 10 curvatures: 2.0679e-01 +- 2.9828e-01
+
+
